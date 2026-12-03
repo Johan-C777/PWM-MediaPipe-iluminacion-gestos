@@ -156,7 +156,7 @@ Demostración continua en tiempo real donde se valida la captura de la webcam, l
 ### 7.2 Ejecución de la Interfaz en Python
 1. Instalar las dependencias necesarias en la terminal:
    ```powershell
-   pip install opencv-python mediapipe pyserial numpy
+   pip install -r requirements.txt   # opencv-python, mediapipe, pyserial, numpy
    ```
 2. Descargar el archivo de modelo oficial `hand_landmarker.task` de MediaPipe y situarlo en el mismo directorio del script.
 3. Verificar en la línea 7 de `gesture_control.py` que el valor coincida con el puerto COM de tu placa:
